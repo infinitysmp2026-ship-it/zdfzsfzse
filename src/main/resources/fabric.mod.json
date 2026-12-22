@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pixycapes",
+  "version": "${version}",
+  "name": "PIXY Custom Capes",
+  "description": "Two client-side purple-and-black cosmetic capes with spring-based cloth physics. Works in live play and Flashback replays.",
+  "authors": ["PIXY"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.pixy.capes.client.PixyCapesClient"] },
+  "mixins": ["pixycapes.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "flashback": "*", "waveycapes": "*" }
+}

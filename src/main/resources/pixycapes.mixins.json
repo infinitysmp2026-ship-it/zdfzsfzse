@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.pixy.capes.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["AvatarRendererMixin", "AbstractClientPlayerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
